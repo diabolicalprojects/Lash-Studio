@@ -1,7 +1,7 @@
 import { ArrowRight, Star } from 'lucide-react'
 import { heroImage } from '../data/images'
 
-const CTA_URL = 'https://calendly.com'
+const CTA_URL = 'https://demo.diabolicalservices.tech/'
 
 export default function Hero() {
   return (

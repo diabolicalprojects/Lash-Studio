@@ -1,7 +1,7 @@
 import { ArrowRight, CalendarCheck } from 'lucide-react'
 import { useInView } from '../hooks/useInView'
 
-const CTA_URL = 'https://calendly.com'
+const CTA_URL = 'https://demo.diabolicalservices.tech/'
 
 export default function CTA() {
   const [ref, isInView] = useInView<HTMLElement>()

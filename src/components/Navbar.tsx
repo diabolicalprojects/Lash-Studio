@@ -8,7 +8,7 @@ const navLinks = [
   { label: 'Sobre mí', href: '#about' },
 ]
 
-const CTA_URL = 'https://calendly.com'
+const CTA_URL = 'https://demo.diabolicalservices.tech/'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
